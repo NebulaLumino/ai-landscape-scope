@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #111827 0%, #030712 50%, #111827 100%);
+  min-height: 100vh;
+  color: #f9fafb;
+}
+
+@layer utilities {
+  .bg-dark-gradient {
+    background: linear-gradient(135deg, #111827 0%, #030712 50%, #111827 100%);
+  }
+}
